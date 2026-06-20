@@ -1,6 +1,6 @@
 # Diabetes Risk Prediction Using Supervised Machine Learning
 
-An end-to-end supervised machine learning pipeline that predicts the likelihood of diabetes in patients using diagnostic health measurements. Three classification algorithms — Logistic Regression, Decision Tree, and Random Forest — are implemented, tuned, and rigorously compared.
+An end-to-end supervised machine learning pipeline that predicts the likelihood of diabetes in patients using diagnostic health measurements. Three classification algorithms: Logistic Regression, Decision Tree, and Random Forest — are implemented, tuned, and rigorously compared.
 
 ## Project Overview
 
@@ -50,12 +50,12 @@ diabetes-prediction-ml/
 
 ## Methodology
 
-1. **Data Cleaning** — Replaced biologically implausible zero values (Glucose, BloodPressure, SkinThickness, Insulin, BMI) with column medians.
-2. **Feature Engineering** — Derived BMI Category, Age Group, and Glucose-to-Insulin Ratio.
-3. **Preprocessing** — Stratified 80/20 train-test split; standard scaling applied for Logistic Regression.
-4. **Model Training** — Logistic Regression, Decision Tree, and Random Forest classifiers.
-5. **Hyperparameter Tuning** — GridSearchCV with 10-fold stratified cross-validation.
-6. **Evaluation** — Accuracy, Precision, Recall, F1-Score, and ROC-AUC on a held-out test set.
+1. **Data Cleaning**: Replaced biologically implausible zero values (Glucose, BloodPressure, SkinThickness, Insulin, BMI) with column medians.
+2. **Feature Engineering**: Derived BMI Category, Age Group, and Glucose-to-Insulin Ratio.
+3. **Preprocessing**: Stratified 80/20 train-test split; standard scaling applied for Logistic Regression.
+4. **Model Training**: Logistic Regression, Decision Tree, and Random Forest classifiers.
+5. **Hyperparameter Tuning**: GridSearchCV with 10-fold stratified cross-validation.
+6. **Evaluation**:  Accuracy, Precision, Recall, F1-Score, and ROC-AUC on a held-out test set.
 
 ## Results
 
@@ -91,17 +91,17 @@ jupyter notebook
 
 1. Open `notebooks/diabetes_ml_project.ipynb` in Jupyter Notebook.
 2. From the menu, select **Cell → Run All** (or **Kernel → Restart & Run All**).
-3. The dataset will be downloaded automatically — no manual steps required.
+3. The dataset will be downloaded automatically, no manual steps required.
 4. All outputs (charts, trained models) will be generated and saved automatically.
 
 ## Software Requirements
 
 See [`requirements.txt`](requirements.txt) for the full list. Core dependencies:
 
-- `pandas`, `numpy` — data manipulation
-- `scikit-learn` — machine learning models and evaluation
-- `matplotlib`, `seaborn` — visualisation
-- `joblib` — model persistence
+- `pandas`, `numpy` for data manipulation
+- `scikit-learn` for machine learning models and evaluation
+- `matplotlib`, `seaborn` for visualisation
+- `joblib` for model persistence
 
 ## Limitations
 
@@ -113,7 +113,7 @@ See the full technical report for a complete discussion of limitations, biases, 
 
 ## Author
 
-[STUDENT FULL NAME] — MSc Artificial Intelligence, Ahmadu Bello University, Zaria
+AHMAD ABUBAKAR (P25EGCP8045). MSc Artificial Intelligence, Ahmadu Bello University, Zaria
 
 ## License
 
