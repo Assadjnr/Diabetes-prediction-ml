@@ -61,8 +61,8 @@ diabetes-prediction-ml/
 
 | Model | Accuracy | F1-Score | ROC-AUC |
 |---|---|---|---|
-| Logistic Regression | *see notebook* | *see notebook* | *see notebook* |
-| Decision Tree | *see notebook* | *see notebook* | *see notebook* |
+| Logistic Regression | *0.7078* | *0.5545* | *0.8152* |
+| Decision Tree | *0.6883* | *0.3514* | *0.7549* |
 | **Random Forest** | **0.7338** | **0.5684** | **0.8170** |
 
 Random Forest achieved the strongest overall discriminative performance and is the recommended model for this task.
